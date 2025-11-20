@@ -1,0 +1,14 @@
+C:\Users\nishu\source\repos\prime or not\prime or not\obj\Debug\net8.0\prime or not.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nishu\source\repos\prime or not\prime or not\obj\Debug\net8.0\prime or not.AssemblyInfoInputs.cache
+C:\Users\nishu\source\repos\prime or not\prime or not\obj\Debug\net8.0\prime or not.AssemblyInfo.cs
+C:\Users\nishu\source\repos\prime or not\prime or not\obj\Debug\net8.0\prime or not.csproj.CoreCompileInputs.cache
+C:\Users\nishu\source\repos\prime or not\prime or not\bin\Debug\net8.0\prime or not.exe
+C:\Users\nishu\source\repos\prime or not\prime or not\bin\Debug\net8.0\prime or not.deps.json
+C:\Users\nishu\source\repos\prime or not\prime or not\bin\Debug\net8.0\prime or not.runtimeconfig.json
+C:\Users\nishu\source\repos\prime or not\prime or not\bin\Debug\net8.0\prime or not.dll
+C:\Users\nishu\source\repos\prime or not\prime or not\bin\Debug\net8.0\prime or not.pdb
+C:\Users\nishu\source\repos\prime or not\prime or not\obj\Debug\net8.0\prime or not.dll
+C:\Users\nishu\source\repos\prime or not\prime or not\obj\Debug\net8.0\refint\prime or not.dll
+C:\Users\nishu\source\repos\prime or not\prime or not\obj\Debug\net8.0\prime or not.pdb
+C:\Users\nishu\source\repos\prime or not\prime or not\obj\Debug\net8.0\prime or not.genruntimeconfig.cache
+C:\Users\nishu\source\repos\prime or not\prime or not\obj\Debug\net8.0\ref\prime or not.dll
